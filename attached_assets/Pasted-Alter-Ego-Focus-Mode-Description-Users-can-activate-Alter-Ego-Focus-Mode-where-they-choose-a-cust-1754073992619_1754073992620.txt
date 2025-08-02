@@ -1,0 +1,47 @@
+Alter-Ego Focus Mode
+
+Description:
+Users can activate Alter-Ego Focus Mode, where they choose a custom “focus character” that represents a version of themselves they want to channel — such as “CEO Me,” “Student Me,” or “Creative Me.” Each alter-ego comes with a unique theme, curated background visuals, and suggested task types that match its energy and goals.
+
+This feature adds personality-driven motivation, allowing users to step into a new mindset and boost focus through identity-based behavior.
+
+⸻
+
+😊 Mood → Plan Generator
+
+Description:
+With the Mood Plan Generator, users start their day by selecting how they feel — tired, lazy, anxious, excited, or focused. Based on the chosen mood, the app automatically generates a realistic 3-task micro plan to meet the user where they are emotionally.
+
+For example, choosing “Feeling lazy?” might create a plan with tasks like:
+→ “Drink water”
+→ “Tidy up for 5 minutes”
+→ “Reply to one message”
+
+This feature helps users build momentum on tough days through small, doable wins.
+
+⸻
+
+🚫 Anti-Overplanner Lock
+
+Description:
+To prevent planning burnout, the app includes the Anti-Overplanner Lock. Users are limited to selecting a maximum of three core tasks per day. Once confirmed, the plan is locked and cannot be edited until the next day.
+
+This forces users to focus on action, not endless re-prioritizing, and helps build trust in their daily commitments without second-guessing.
+
+⸻
+
+📂 “If Not Now” List
+
+Description:
+Tasks that can’t be completed right away (e.g., “Ask boss,” “Laptop charging,” or “Waiting on reply”) can be moved to a special “If Not Now” list. This list is separate from the main daily planner, helping users remove temporary blockers from their active to-do list.
+
+By clearing up mental and visual clutter, users are more likely to stay productive without feeling overwhelmed or distracted by context-limited tasks.
+
+⸻
+
+📴 Offline-Only Mode
+
+Description:
+When enabled, Offline-Only Mode ensures that timers and task check-ins only work if the user has WiFi and mobile data turned off. This intentional design encourages distraction-free work by rewarding deep focus and minimizing online temptation.
+
+A simple switch to airplane mode activates the experience — helping users build stronger offline habits and regain control of their attention span.
